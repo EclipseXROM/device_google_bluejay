@@ -15,3 +15,10 @@ ro.com.google.ime.kb_pad_port_b=6.4
 # Quick start
 ro.quick_start.device_id=bluejay
 ro.quick_start.oem_id=00e0
+
+# Debug and verbose boot settings
+ro.config.logcat=1
+ro.config.kmsg=1
+persist.service.adb.enable=1
+persist.service.debuggerd.enable=1
+persist.sys.restrict_logcat=0
