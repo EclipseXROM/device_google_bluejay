@@ -28,3 +28,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=$(DEVICE_CODENAME)
 
 $(call inherit-product, $(VENDOR_PATH)/$(DEVICE_CODENAME)-vendor.mk)
+
+# EclipseX common product layer (first-party suite, EclipseX Home, debloat).
+# -if-exists so this file also parses before `repo sync` pulls common.
+$(call inherit-product-if-exists, vendor/eclipsex/common/eclipsex.mk)
